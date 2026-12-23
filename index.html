@@ -305,14 +305,14 @@ button.afcard:hover{background:rgba(78,94,160,.55);border-color:var(--gold)}
 <div id="loading"><h1>Kingdom of Asteria</h1><p>Preparing the world…</p></div>
 <div id="afgate"><h1>Kingdom of Asteria</h1>
 <section id="afwl" aria-labelledby="afwl-h">
-<h2 id="afwl-h">Join the waitlist</h2>
+<h2 id="afwl-h">Join the Beta Allowlist</h2>
 <p id="afwl-sub">Step 1 of 2: choose a username and paste your Solana wallet address.</p>
 <form id="afwl-form" novalidate>
 <label for="afwl-user">Username</label>
 <input id="afwl-user" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="14" placeholder="3 to 14 letters, numbers or _">
 <label for="afwl-wallet">Solana wallet address</label>
 <input id="afwl-wallet" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="44">
-<button type="submit" class="primary" id="afwl-go">Join waitlist</button>
+<button type="submit" class="primary" id="afwl-go">Join Beta Allowlist</button>
 </form>
 <p id="afwl-msg" role="status" aria-live="polite"></p>
 <div id="afwl-quests"></div>
@@ -347,7 +347,7 @@ button.afcard:hover{background:rgba(78,94,160,.55);border-color:var(--gold)}
 <li><b>Play Anywhere</b> &ndash; Runs in your browser on desktop, tablet and phone, with touch controls built in.</li>
 <li><b>Global Leaderboard</b> &ndash; Add your Solana wallet address and compete for recognition.</li>
 </ul></section>
-<section><h2>&#129689; TGE &ndash; Coming Soon</h2><ul><li><b>Play and collect points</b> during the beta test</li><li><b>Points will be converted to real tokens</b> at the Token Generation Event (TGE)</li><li>TGE date and conversion rate will be announced</li><li>Points from cheating, bots or multiple accounts will be removed</li></ul></section><section><h2>&#128506;&#65039; Roadmap</h2><div class="g2"><div class="h"><b>Phase 1: The Awakening (Presale &amp; Beta)</b><ul><li>Website and social launch</li><li>Hero and lore reveal</li><li>Whitelist registration</li><li>Presale opens</li><li>Beta test of the game for presale supporters</li><li>Player feedback and bug fixes</li></ul></div><div class="h"><b>Phase 2: Season One</b><ul><li>Public game launch after beta testing</li><li>TGE and points-to-token conversion</li><li>Daily quests go live</li><li>First competitive season and prize pool</li></ul></div><div class="h"><b>Phase 3: The Expansion</b><ul><li>Advanced gear and skill trees</li><li>Ranked PvP Arena</li><li>Peer-to-peer marketplace for items, heroes and collectibles</li></ul></div><div class="h"><b>Phase 4: Age of Legends</b><ul><li>Guilds and Alliance Wars</li><li>World Boss Raids</li><li>New realms, stories and heroes</li></ul></div></div></section>
+<section><h2>&#129689; TGE &ndash; Coming Soon</h2><ul><li><b>Play and collect points</b> during the beta test</li><li><b>Points will be converted to real tokens</b> at the Token Generation Event (TGE)</li><li>TGE date and conversion rate will be announced</li><li>Points from cheating, bots or multiple accounts will be removed</li></ul></section><section><h2>&#128506;&#65039; Roadmap</h2><div class="g2"><div class="h"><b>Phase 1: The Awakening (Presale &amp; Beta)</b><ul><li>Website and social launch</li><li>Hero and lore reveal</li><li>Beta Allowlist registration</li><li>Presale opens</li><li>Beta test of the game for presale supporters</li><li>Player feedback and bug fixes</li></ul></div><div class="h"><b>Phase 2: Season One</b><ul><li>Public game launch after beta testing</li><li>TGE and points-to-token conversion</li><li>Daily quests go live</li><li>First competitive season and prize pool</li></ul></div><div class="h"><b>Phase 3: The Expansion</b><ul><li>Advanced gear and skill trees</li><li>Ranked PvP Arena</li><li>Peer-to-peer marketplace for items, heroes and collectibles</li></ul></div><div class="h"><b>Phase 4: Age of Legends</b><ul><li>Guilds and Alliance Wars</li><li>World Boss Raids</li><li>New realms, stories and heroes</li></ul></div></div></section>
 <section><h2>Built for Adventurers. Created for the Community.</h2><p>Kingdom of Asteria brings together fantasy adventure, anime-inspired characters, action-packed gameplay, and digital collectibles in one evolving gaming ecosystem.</p>
 <p style="margin-top:10px">Whether you&rsquo;re an explorer, competitive player, or NFT collector, there&rsquo;s a place for you in Windmere Valley.</p></section>
 <section class="afend"><h2>Your adventure begins here.</h2><p><b>KINGDOM OF ASTERIA</b> &mdash; Enter the Valley. Forge Your Legend.</p><p style="margin-top:10px"><i>Rewards depend on gameplay, season rules and availability, and are not guaranteed.</i></p></section><footer style="text-align:center;padding:20px 12px 8px"><a href="https://x.com/asteriakingdom" target="_blank" rel="noopener" style="display:inline-block;margin:0 6px;padding:10px 18px;border:1px solid var(--line);border-radius:4px;color:var(--gold);text-decoration:none">&#120143; Follow on X</a><a href="https://discord.gg/efVPgfJrs" target="_blank" rel="noopener" style="display:inline-block;margin:0 6px;padding:10px 18px;border:1px solid var(--line);border-radius:4px;color:var(--gold);text-decoration:none">&#128172; Join Discord</a><a href="https://t.me/KingdomOfAsteria" target="_blank" rel="noopener" style="display:inline-block;margin:0 6px;padding:10px 18px;border:1px solid var(--line);border-radius:4px;color:var(--gold);text-decoration:none">&#9992;&#65039; Join Telegram</a><p style="margin-top:12px;font-size:12px;opacity:.6">&copy; 2026 Kingdom of Asteria</p></footer>
@@ -9048,7 +9048,7 @@ function showQuests(){
  $('afwl-sub').textContent='Step 2 of 2: finish all the social quests to complete your spot.';
  window.__afSetWallet(joined.wallet);drawQuests()}
 window.addEventListener('af-wallet-claimed',()=>{if(joined)drawQuests()});
-window.addEventListener('af-quests-done',()=>{if(!joined||ls('aetherfall-wallet')!==joined.wallet)return;$('afwl-sub').textContent='All done, '+joined.username+'. You’re on the waitlist.';say('');if(!gate.hidden){ls('af-unlocked','1');enter.hidden=false;enter.scrollIntoView({block:'nearest'})}});
+window.addEventListener('af-quests-done',()=>{if(!joined||ls('aetherfall-wallet')!==joined.wallet)return;$('afwl-sub').textContent='All done, '+joined.username+'. You’re on the Beta Allowlist.';say('');if(!gate.hidden){ls('af-unlocked','1');enter.hidden=false;enter.scrollIntoView({block:'nearest'})}});
 ['keydown','keyup'].forEach(k=>form.addEventListener(k,e=>e.stopPropagation()));
 const fill=()=>{if(!us.value)us.value=ls('af-username-ok');if(!wa.value)wa.value=ls('aetherfall-wallet')};
 fill();window.addEventListener('af-name-set',fill);
