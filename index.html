@@ -9077,4 +9077,16 @@ html body #afprofile button,html body #afwalletbox button{background:#10303f!imp
 html body #afprofile button:first-of-type,html body #afwalletbox button:first-of-type{background:#66dfc5!important;border:var(--pxp) solid!important;border-image:none!important;border-color:#e0ffec #2c8f84 #2c8f84 #e0ffec!important;color:#071621!important}
 #afgate{background:#071621!important}
 </style>
+<style id="af-fab-pos">
+/* mode + chat buttons: above the joystick and emote buttons on touch screens */
+@media (pointer:coarse){
+  html body #afm-fab{bottom:calc(244px + env(safe-area-inset-bottom,0px))!important}
+  html body #afc-btn{bottom:calc(298px + env(safe-area-inset-bottom,0px))!important}
+  body:has(#afem.open) #afm-fab,body:has(#afem.open) #afc-btn{visibility:hidden}
+}
+@media (pointer:coarse) and (orientation:landscape){
+  html body #afm-fab{left:66px!important;bottom:calc(150px + env(safe-area-inset-bottom,0px))!important}
+  html body #afc-btn{left:66px!important;bottom:calc(202px + env(safe-area-inset-bottom,0px))!important}
+}
+</style>
 </body></html>
